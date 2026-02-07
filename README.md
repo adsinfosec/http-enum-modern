@@ -320,7 +320,7 @@ Same as Nmap - See https://nmap.org/book/man-legal.html
 
 ## Author
 
-Modernized for 2026 infrastructure based on original work by Ange Gutek and Ron Bowes.
+Modernized by Amandeep Singh for 2026 infrastructure based on original work by Ange Gutek and Ron Bowes.
 
 ## Support & Community
 
